@@ -1,0 +1,1139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Generated HTML</title><style>body{font-family:'Inter',sans-serif;padding:1rem;color:#111827;line-height:1.6;}p{margin-bottom:1rem;}</style></head><body><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Bill & Commission Mobile</title>
+    
+    <!-- PWA & Mobile Optimization -->
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <link rel="manifest" href='data:application/manifest+json;charset=utf-8,{"name":"Billing Mobile","short_name":"BillApp","start_url":".","display":"standalone","background_color":"#ffffff","theme_color":"#2563eb","icons":[{"src":"https://picsum.photos/seed/icon192/192/192","sizes":"192x192","type":"image/jpeg"},{"src":"https://picsum.photos/seed/icon512/512/512","sizes":"512x512","type":"image/jpeg"}]}'>
+
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1e40af;
+            --secondary: #64748b;
+            --bg: #f1f5f9;
+            --surface: #ffffff;
+            --text: #0f172a;
+            --text-light: #64748b;
+            --border: #cbd5e1;
+            --success: #10b981;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --radius: 16px;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            padding-bottom: 80px;
+        }
+
+        /* Header */
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 { margin: 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+
+        /* Layout */
+        main {
+            padding: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: var(--surface);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.25rem;
+            color: var(--primary);
+            border-bottom: 2px solid var(--bg);
+            padding-bottom: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Mobile Friendly Form Elements */
+        .form-group { margin-bottom: 1.25rem; }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 16px; /* Large touch targets */
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            font-size: 1.1rem; /* Readable font size */
+            background: var(--bg);
+            color: var(--text);
+            transition: all 0.2s;
+            appearance: none;
+        }
+        
+        select {
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%2364748b%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 0.65em auto;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: var(--surface);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+        }
+
+        .row { display: flex; gap: 12px; }
+        .col { flex: 1; }
+
+        /* Toggles */
+        .toggle-group {
+            display: flex;
+            background: var(--bg);
+            padding: 4px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            gap: 4px;
+        }
+        
+        .toggle-option {
+            flex: 1;
+            text-align: center;
+            padding: 10px 4px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            color: var(--text-light);
+            transition: all 0.2s;
+            font-weight: 600;
+        }
+
+        .toggle-option.active {
+            background: var(--surface);
+            color: var(--primary);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            font-weight: 800;
+        }
+
+        /* Results Display */
+        .result-box {
+            background: var(--bg);
+            padding: 1rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+        }
+        .result-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+            align-items: center;
+        }
+
+        .result-row.net {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 2px solid var(--border);
+        }
+
+        /* Buttons */
+        .actions { display: flex; gap: 12px; margin-top: 1.5rem; }
+        .btn {
+            flex: 1;
+            padding: 16px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: transform 0.1s, opacity 0.2s;
+        }
+        .btn:active { transform: scale(0.98); }
+        .btn-primary { background: var(--primary); color: white; box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.3); }
+        .btn-secondary { background: var(--secondary); color: white; }
+        .btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+        .btn-danger { background: var(--danger); color: white; }
+        .btn-sm { padding: 8px 12px; font-size: 0.8rem; flex: initial; border-radius: 8px;}
+
+        /* Tabs */
+        .tabs { display: flex; margin-bottom: 10px; border-bottom: 2px solid var(--border); }
+        .tab { flex: 1; padding: 12px; text-align: center; cursor: pointer; font-weight: 700; color: var(--text-light); }
+        .tab.active { color: var(--primary); border-bottom: 3px solid var(--primary); margin-bottom: -2px; }
+
+        /* History List */
+        .history-list { list-style: none; padding: 0; margin: 0; }
+        .history-item {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .history-item:last-child { border-bottom: none; }
+        
+        .h-header { display: flex; justify-content: space-between; align-items: flex-start; }
+        .h-name { font-weight: 800; font-size: 1.1rem; color: var(--text); }
+        .h-amount { font-weight: 900; color: var(--primary); font-size: 1.2rem; }
+        .h-meta { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-light); }
+        .h-actions { display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end; flex-wrap: wrap; }
+
+        /* Toast */
+        #toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1e293b;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s, bottom 0.3s;
+            z-index: 1000;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.2);
+        }
+        #toast.show { opacity: 1; bottom: 40px; }
+
+        /* =========================================
+           PROFESSIONAL INVOICE PRINT STYLES
+           ========================================= */
+        #invoice-print-area { display: none; }
+
+        @media print {
+            @page { size: A4; margin: 0; }
+            body { margin: 0; background: white; }
+            body * { visibility: hidden; }
+            
+            #invoice-print-area, #invoice-print-area * { visibility: visible; }
+            
+            #invoice-print-area {
+                display: block;
+                position: absolute;
+                left: 0; top: 0;
+                width: 100%;
+                background: white;
+                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+                color: #333;
+                padding: 40px;
+                box-sizing: border-box;
+                z-index: 10000;
+            }
+
+            /* Container to constrain width nicely */
+            .inv-container {
+                max-width: 800px;
+                margin: 0 auto;
+                border: 1px solid #e0e0e0;
+                padding: 40px;
+                box-shadow: 0 0 20px rgba(0,0,0,0.05);
+                height: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+
+            /* Header Area */
+            .inv-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 40px;
+                padding-bottom: 20px;
+                border-bottom: 2px solid #333;
+            }
+
+            .inv-title h1 {
+                margin: 0;
+                font-size: 42px;
+                text-transform: uppercase;
+                color: #1e293b;
+                letter-spacing: 2px;
+            }
+
+            .inv-meta {
+                text-align: right;
+                font-size: 14px;
+            }
+            .inv-meta p { margin: 5px 0; font-weight: 500; }
+            .inv-meta strong { display: inline-block; width: 80px; color: #64748b; }
+
+            /* Addresses Grid */
+            .inv-addresses {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+                margin-bottom: 40px;
+            }
+
+            .inv-block h3 {
+                margin: 0 0 10px 0;
+                font-size: 12px;
+                text-transform: uppercase;
+                color: #64748b;
+                letter-spacing: 1px;
+            }
+
+            .inv-block p {
+                margin: 0;
+                font-size: 16px;
+                font-weight: 600;
+                color: #0f172a;
+                line-height: 1.5;
+            }
+
+            .inv-block small {
+                display: block;
+                margin-top: 5px;
+                font-weight: 400;
+                font-size: 14px;
+                color: #475569;
+            }
+
+            /* Professional Table */
+            .inv-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 30px;
+            }
+
+            .inv-table th {
+                text-align: left;
+                padding: 12px 8px;
+                background-color: #f8fafc;
+                color: #64748b;
+                font-size: 12px;
+                text-transform: uppercase;
+                border-bottom: 2px solid #e2e8f0;
+            }
+
+            .inv-table td {
+                padding: 16px 8px;
+                border-bottom: 1px solid #e2e8f0;
+                font-size: 14px;
+                color: #334155;
+            }
+
+            .inv-table .col-desc { width: 50%; }
+            .inv-table .col-qty { width: 15%; text-align: center; }
+            .inv-table .col-rate { width: 15%; text-align: right; }
+            .inv-table .col-amt { width: 20%; text-align: right; font-weight: 600; }
+
+            /* Totals Section */
+            .inv-totals {
+                display: flex;
+                justify-content: flex-end;
+                margin-bottom: 60px;
+            }
+
+            .totals-table {
+                width: 300px;
+                border-collapse: collapse;
+            }
+
+            .totals-table td {
+                padding: 8px 0;
+                text-align: right;
+                font-size: 14px;
+                color: #64748b;
+                border-bottom: 1px solid #f1f5f9;
+            }
+
+            .totals-table .final-total td {
+                font-size: 18px;
+                font-weight: 800;
+                color: #1e293b;
+                border-bottom: none;
+                padding-top: 15px;
+            }
+
+            /* Footer */
+            .inv-footer {
+                margin-top: auto;
+                padding-top: 20px;
+                border-top: 1px solid #e2e8f0;
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-end;
+                font-size: 12px;
+                color: #94a3b8;
+                flex-wrap: wrap;
+            }
+
+            .terms { max-width: 50%; }
+            .terms h4 { color: #475569; margin-bottom: 8px; }
+            .sign-box {
+                text-align: center;
+                padding-top: 30px;
+                width: 200px;
+                border-top: 1px solid #cbd5e1;
+                color: #475569;
+                font-weight: 600;
+            }
+
+            /* Thank You Message */
+            .thank-you-msg {
+                width: 100%;
+                text-align: center;
+                margin-top: 30px;
+                padding-top: 20px;
+                border-top: 1px dashed #cbd5e1;
+                font-size: 18px;
+                font-weight: 700;
+                color: #2563eb;
+                letter-spacing: 0.5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="app-title">Billing App</h1>
+        <!-- Language button removed as requested -->
+    </header>
+
+    <main>
+        <!-- Input Section -->
+        <section class="card" id="form-card">
+            <div class="card-title">
+                <span id="lbl-details">Transaction Details</span>
+                <span id="mode-indicator" style="font-size:0.8rem; color:var(--success); display:none;">(Edit Mode)</span>
+            </div>
+            
+            <div class="form-group">
+                <label for="partyName" id="lbl-party">Party Name</label>
+                <input type="text" id="partyName" placeholder="Enter name">
+            </div>
+
+            <div class="row">
+                <div class="col form-group">
+                    <label for="billDate" id="lbl-date">Date</label>
+                    <input type="date" id="billDate">
+                </div>
+                <div class="col form-group">
+                    <label for="vehicleNo" id="lbl-vehicle">Vehicle No</label>
+                    <input type="text" id="vehicleNo" placeholder="ABC-1234">
+                </div>
+            </div>
+
+            <!-- Weight Section: Mnds First, then Kg -->
+            <div class="row">
+                <div class="col form-group">
+                    <label for="weight_mnd" id="lbl-mnd">Weight (Mnds)</label>
+                    <input type="number" id="weight_mnd" placeholder="0" oninput="calculateTotal()">
+                </div>
+                <div class="col form-group">
+                    <label for="weight_kg" id="lbl-kg">Weight (Kg)</label>
+                    <input type="number" id="weight_kg" placeholder="0" oninput="calculateTotal()">
+                </div>
+            </div>
+
+            <!-- Rate: Only Fi Mnd -->
+            <div class="form-group">
+                <label for="rate" id="lbl-rate">Rate Fi Mnd</label>
+                <input type="number" id="rate" placeholder="0" oninput="calculateTotal()">
+            </div>
+        </section>
+
+        <!-- Commission Section -->
+        <section class="card">
+            <div class="card-title" id="lbl-commission-title">Commission</div>
+            
+            <div class="toggle-group">
+                <div class="toggle-option active" id="opt-fixed" onclick="setCommissionMode('fixed')">Fixed</div>
+                <div class="toggle-option" id="opt-percent" onclick="setCommissionMode('percent')">Percent (%)</div>
+                <div class="toggle-option" id="opt-unit" onclick="setCommissionMode('unit')">Per Mnd</div>
+            </div>
+
+            <div class="form-group">
+                <label for="commissionValue" id="lbl-comm-val">Commission Value</label>
+                <input type="number" id="commissionValue" placeholder="0" oninput="calculateTotal()">
+            </div>
+
+            <!-- Calculation Summary -->
+            <div class="result-box">
+                <div class="result-row">
+                    <span id="lbl-base">Base Amount:</span>
+                    <span id="disp-base">0.00</span>
+                </div>
+                <div class="result-row" style="color: var(--primary);">
+                    <span id="lbl-comm-add">+ Commission:</span>
+                    <span id="disp-comm">0.00</span>
+                </div>
+                <div class="result-row net">
+                    <span id="lbl-net">Total Payable:</span>
+                    <span id="disp-net">0.00</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="btn btn-primary" onclick="saveData()">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4"></path></svg>
+                    <span id="btn-save">Save</span>
+                </button>
+                <button class="btn btn-outline" onclick="resetForm()">
+                    <span id="btn-clear">Clear</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Filters / Settings -->
+        <section>
+            <details>
+                <summary>
+                    <span id="lbl-filters-title">Settings & Filters</span>
+                </summary>
+                <div class="filter-body" style="background: var(--bg); padding: 1rem; border-radius: 0 0 12px 12px; border: 1px solid var(--border); border-top:none;">
+                    
+                    <div class="row form-group">
+                        <div class="col">
+                            <label id="lbl-search">Search</label>
+                            <input type="text" id="searchInput" oninput="renderHistory()" placeholder="Search...">
+                        </div>
+                    </div>
+                    <div class="row form-group">
+                        <div class="col">
+                            <label id="lbl-date-from">From</label>
+                            <input type="date" id="dateFrom" onchange="renderHistory()">
+                        </div>
+                        <div class="col">
+                            <label id="lbl-date-to">To</label>
+                            <input type="date" id="dateTo" onchange="renderHistory()">
+                        </div>
+                    </div>
+                    <div class="row form-group">
+                        <div class="col">
+                            <label id="lbl-sort">Sort</label>
+                            <select id="sortSelect" onchange="renderHistory()">
+                                <option value="date-desc" id="opt-date-desc">Newest First</option>
+                                <option value="date-asc" id="opt-date-asc">Oldest First</option>
+                                <option value="amount-desc" id="opt-amt-desc">Highest Amount</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btn btn-secondary btn-sm" onclick="exportData()" id="btn-backup">Backup</button>
+                        <button class="btn btn-secondary btn-sm" onclick="document.getElementById('importFile').click()" id="btn-restore">Restore</button>
+                        <input type="file" id="importFile" style="display:none" onchange="importData(this)" accept=".json">
+                    </div>
+                </div>
+            </details>
+        </section>
+
+        <!-- History List -->
+        <section class="card">
+            <div class="tabs">
+                <div class="tab active" onclick="switchTab('active')" id="tab-active">Transactions</div>
+                <div class="tab" onclick="switchTab('trash')" id="tab-trash">Recycle Bin</div>
+            </div>
+            <ul id="historyList" class="history-list"></ul>
+        </section>
+    </main>
+
+    <!-- Toast -->
+    <div id="toast">Message</div>
+
+    <!-- PROFESSIONAL INVOICE PRINT AREA -->
+    <div id="invoice-print-area">
+        <div class="inv-container">
+            <!-- Header -->
+            <div class="inv-header">
+                <div class="inv-title">
+                    <h1 id="inv-head">INVOICE</h1>
+                    <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Billing App Professional</div>
+                </div>
+                <div class="inv-meta">
+                    <p><strong>Invoice #:</strong> <span id="out-bill-no">001</span></p>
+                    <p><strong>Date:</strong> <span id="out-date">--/--/----</span></p>
+                </div>
+            </div>
+
+            <!-- Address / Details Grid -->
+            <div class="inv-addresses">
+                <div class="inv-block">
+                    <h3>Party Name</h3>
+                    <p id="out-party">Party Name</p>
+                    <small id="out-vehicle">Vehicle: ABC-1234</small>
+                </div>
+                <div class="inv-block" style="text-align: right;">
+                    <h3>Weight Details</h3>
+                    <p><span id="out-mnd">0</span> Mnds <small>+</small> <span id="out-kg">0</span> Kg</p>
+                    <small>Total Weight: <span id="out-total-weight">0</span> Mnds</small>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <table class="inv-table">
+                <thead>
+                    <tr>
+                        <th class="col-desc">Description</th>
+                        <th class="col-qty">Rate (Fi Mnd)</th>
+                        <th class="col-amt">Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="col-desc">Goods Amount</td>
+                        <td class="col-qty" id="table-rate">0</td>
+                        <td class="col-amt" id="table-base">0.00</td>
+                    </tr>
+                    <tr>
+                        <td class="col-desc">Commission / Charges</td>
+                        <td class="col-qty">-</td>
+                        <td class="col-amt" id="table-comm">0.00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Totals -->
+            <div class="inv-totals">
+                <table class="totals-table">
+                    <tr>
+                        <td>Subtotal:</td>
+                        <td id="final-base">0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Total Payable:</td>
+                        <td id="final-total" style="font-size: 24px; color: #2563eb;">0.00</td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Footer -->
+            <div class="inv-footer">
+                <div class="terms">
+                    <h4>Terms & Conditions</h4>
+                    <p>1. Goods once sold will not be taken back.</p>
+                    <p>2. Payment is due immediately upon receipt.</p>
+                    <p>3. Subject to local jurisdiction.</p>
+                </div>
+                <div class="sign-box">
+                    Authorised Signatory
+                </div>
+                
+                <!-- Thank You Message -->
+                <div class="thank-you-msg">
+                    <span id="out-thank-you">Thank you for choosing us!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- State ---
+        let state = {
+            viewTab: 'active',
+            commMode: 'fixed',
+            transactions: [],
+            trash: [],
+            editingId: null
+        };
+
+        const translations = {
+            en: {
+                appTitle: "Billing App",
+                details: "Transaction Details",
+                party: "Party Name",
+                date: "Date",
+                vehicle: "Vehicle No",
+                mnd: "Weight (Mnds)",
+                kg: "Weight (Kg)",
+                rate: "Rate Fi Mnd",
+                commTitle: "Commission",
+                optFixed: "Fixed",
+                optPercent: "Percent (%)",
+                optUnit: "Per Mnd",
+                commVal: "Commission Value",
+                base: "Base Amount:",
+                commAdd: "+ Commission:",
+                net: "Total Payable:",
+                save: "Save Record",
+                update: "Update Record",
+                clear: "Clear",
+                filters: "Settings & Filters",
+                search: "Search Party/Vehicle",
+                dateFrom: "From Date",
+                dateTo: "To Date",
+                sort: "Sort By",
+                sortNew: "Newest First",
+                sortOld: "Oldest First",
+                sortHigh: "Highest Amount",
+                backup: "Backup",
+                restore: "Restore",
+                history: "Transactions",
+                trash: "Recycle Bin",
+                noHistory: "No records found",
+                edit: "Edit",
+                delete: "Delete",
+                restoreBtn: "Restore",
+                permanentDelete: "Delete Forever",
+                print: "PDF",
+                saved: "Saved!",
+                updated: "Updated!",
+                restored: "Restored!",
+                deleted: "Moved to Bin",
+                confirmDel: "Move to Recycle Bin?",
+                confirmPermDel: "Delete permanently?",
+                invHead: "INVOICE",
+                billNo: "INV-",
+                thankYou: "Thank you for choosing us!"
+            }
+        };
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('billDate').valueAsDate = new Date();
+            
+            const storedData = localStorage.getItem('billApp_Mobile_v3');
+            if (storedData) {
+                const parsed = JSON.parse(storedData);
+                state.transactions = parsed.transactions || [];
+                state.trash = parsed.trash || [];
+            }
+            
+            applyLanguage();
+            renderHistory();
+        });
+
+        // --- Core Logic ---
+        function applyLanguage() {
+            const t = translations.en; // Always use English
+
+            document.getElementById('app-title').textContent = t.appTitle;
+            document.getElementById('lbl-details').textContent = t.details;
+            document.getElementById('lbl-party').textContent = t.party;
+            document.getElementById('lbl-date').textContent = t.date;
+            document.getElementById('lbl-vehicle').textContent = t.vehicle;
+            document.getElementById('lbl-mnd').textContent = t.mnd;
+            document.getElementById('lbl-kg').textContent = t.kg;
+            document.getElementById('lbl-rate').textContent = t.rate;
+            document.getElementById('lbl-commission-title').textContent = t.commTitle;
+            
+            document.getElementById('opt-fixed').textContent = t.optFixed;
+            document.getElementById('opt-percent').textContent = t.optPercent;
+            document.getElementById('opt-unit').textContent = t.optUnit;
+            document.getElementById('lbl-comm-val').textContent = t.commVal;
+            
+            document.getElementById('lbl-base').textContent = t.base;
+            document.getElementById('lbl-comm-add').textContent = t.commAdd;
+            document.getElementById('lbl-net').textContent = t.net;
+            
+            const saveBtn = document.getElementById('btn-save');
+            saveBtn.textContent = state.editingId ? t.update : t.save;
+            document.getElementById('btn-clear').textContent = t.clear;
+
+            document.getElementById('lbl-filters-title').textContent = t.filters;
+            document.getElementById('lbl-search').textContent = t.search;
+            document.getElementById('lbl-date-from').textContent = t.dateFrom;
+            document.getElementById('lbl-date-to').textContent = t.dateTo;
+            document.getElementById('lbl-sort').textContent = t.sort;
+            document.getElementById('opt-date-desc').textContent = t.sortNew;
+            document.getElementById('opt-date-asc').textContent = t.sortOld;
+            document.getElementById('opt-amt-desc').textContent = t.sortHigh;
+            document.getElementById('btn-backup').textContent = t.backup;
+            document.getElementById('btn-restore').textContent = t.restore;
+
+            document.getElementById('tab-active').textContent = t.history;
+            document.getElementById('tab-trash').textContent = t.trash;
+
+            document.getElementById('inv-head').textContent = t.invHead;
+        }
+
+        function setCommissionMode(mode) {
+            state.commMode = mode;
+            document.getElementById('opt-fixed').classList.toggle('active', mode === 'fixed');
+            document.getElementById('opt-percent').classList.toggle('active', mode === 'percent');
+            document.getElementById('opt-unit').classList.toggle('active', mode === 'unit');
+            calculateTotal();
+        }
+
+        function calculateTotal() {
+            const wMnd = parseFloat(document.getElementById('weight_mnd').value) || 0;
+            const wKg = parseFloat(document.getElementById('weight_kg').value) || 0;
+            const rate = parseFloat(document.getElementById('rate').value) || 0;
+            const commInput = parseFloat(document.getElementById('commissionValue').value) || 0;
+
+            // 1 Mnd = 40 Kg
+            const totalMnds = wMnd + (wKg / 40);
+
+            // Base Amount
+            const base = totalMnds * rate;
+
+            // Commission
+            let commission = 0;
+            if (state.commMode === 'fixed') {
+                commission = commInput;
+            } else if (state.commMode === 'percent') {
+                commission = (base * commInput) / 100;
+            } else if (state.commMode === 'unit') {
+                commission = totalMnds * commInput;
+            }
+
+            const total = base + commission;
+
+            document.getElementById('disp-base').textContent = formatMoney(base);
+            document.getElementById('disp-comm').textContent = "+ " + formatMoney(commission);
+            document.getElementById('disp-net').textContent = formatMoney(total);
+
+            return { base, commission, total, totalMnds };
+        }
+
+        function formatMoney(amount) {
+            return amount.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        }
+
+        function formatDateDisplay(dateString) {
+            if (!dateString) return '';
+            const parts = dateString.split('-');
+            if (parts.length !== 3) return dateString;
+            return `${parts[2]}/${parts[1]}/${parts[0]}`;
+        }
+
+        // --- CRUD Operations ---
+
+        function saveData() {
+            const partyName = document.getElementById('partyName').value.trim();
+            if (!partyName) {
+                showToast("Please enter Party Name");
+                return;
+            }
+
+            const calcs = calculateTotal();
+            const transaction = {
+                id: state.editingId || Date.now(),
+                date: document.getElementById('billDate').value,
+                party: partyName,
+                vehicle: document.getElementById('vehicleNo').value,
+                weightMnd: document.getElementById('weight_mnd').value,
+                weightKg: document.getElementById('weight_kg').value,
+                totalMnds: calcs.totalMnds,
+                rate: document.getElementById('rate').value,
+                commMode: state.commMode,
+                commVal: document.getElementById('commissionValue').value,
+                base: calcs.base,
+                commission: calcs.commission,
+                total: calcs.total
+            };
+
+            if (state.editingId) {
+                const index = state.transactions.findIndex(t => t.id === state.editingId);
+                if (index !== -1) state.transactions[index] = transaction;
+                showToast(translations.en.updated);
+                state.editingId = null;
+                document.getElementById('mode-indicator').style.display = 'none';
+            } else {
+                state.transactions.unshift(transaction);
+                showToast(translations.en.saved);
+            }
+
+            saveLocalStorage();
+            renderHistory();
+            resetForm();
+        }
+
+        function softDeleteTransaction(id) {
+            if (confirm(translations.en.confirmDel)) {
+                const index = state.transactions.findIndex(t => t.id === id);
+                if (index !== -1) {
+                    const item = state.transactions.splice(index, 1)[0];
+                    state.trash.unshift(item);
+                    saveLocalStorage();
+                    renderHistory();
+                    showToast(translations.en.deleted);
+                }
+            }
+        }
+
+        function permanentDeleteTransaction(id) {
+            if (confirm(translations.en.confirmPermDel)) {
+                state.trash = state.trash.filter(t => t.id !== id);
+                saveLocalStorage();
+                renderHistory();
+            }
+        }
+
+        function restoreTransaction(id) {
+            const index = state.trash.findIndex(t => t.id === id);
+            if (index !== -1) {
+                const item = state.trash.splice(index, 1)[0];
+                state.transactions.unshift(item);
+                saveLocalStorage();
+                renderHistory();
+                showToast(translations.en.restored);
+            }
+        }
+
+        function editTransaction(id) {
+            const t = state.transactions.find(x => x.id === id);
+            if (!t) return;
+
+            state.editingId = id;
+            document.getElementById('mode-indicator').style.display = 'inline';
+            
+            document.getElementById('partyName').value = t.party;
+            document.getElementById('billDate').value = t.date;
+            document.getElementById('vehicleNo').value = t.vehicle;
+            
+            if(t.weightMnd !== undefined) document.getElementById('weight_mnd').value = t.weightMnd;
+            if(t.weightKg !== undefined) document.getElementById('weight_kg').value = t.weightKg;
+            
+            document.getElementById('rate').value = t.rate;
+            
+            setCommissionMode(t.commMode);
+            document.getElementById('commissionValue').value = t.commVal;
+            
+            calculateTotal();
+            applyLanguage();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function resetForm() {
+            document.getElementById('partyName').value = "";
+            document.getElementById('vehicleNo').value = "";
+            document.getElementById('weight_mnd').value = "";
+            document.getElementById('weight_kg').value = "";
+            document.getElementById('rate').value = "";
+            document.getElementById('commissionValue').value = "";
+            document.getElementById('billDate').valueAsDate = new Date();
+            
+            state.editingId = null;
+            document.getElementById('mode-indicator').style.display = 'none';
+            applyLanguage();
+            calculateTotal();
+        }
+
+        function switchTab(tab) {
+            state.viewTab = tab;
+            document.getElementById('tab-active').classList.toggle('active', tab === 'active');
+            document.getElementById('tab-trash').classList.toggle('active', tab === 'trash');
+            renderHistory();
+        }
+
+        // --- Filtering & Rendering ---
+
+        function getFilteredData() {
+            let sourceList = state.viewTab === 'active' ? state.transactions : state.trash;
+            let list = [...sourceList];
+            
+            const from = document.getElementById('dateFrom').value;
+            const to = document.getElementById('dateTo').value;
+            if (from) list = list.filter(t => t.date >= from);
+            if (to) list = list.filter(t => t.date <= to);
+
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            if (query) {
+                list = list.filter(t => 
+                    t.party.toLowerCase().includes(query) || 
+                    t.vehicle.toLowerCase().includes(query)
+                );
+            }
+
+            const sortVal = document.getElementById('sortSelect').value;
+            list.sort((a, b) => {
+                if (sortVal === 'date-desc') return new Date(b.date) - new Date(a.date);
+                if (sortVal === 'date-asc') return new Date(a.date) - new Date(b.date);
+                if (sortVal === 'amount-desc') return b.total - a.total;
+                return 0;
+            });
+
+            return list;
+        }
+
+        function renderHistory() {
+            const list = document.getElementById('historyList');
+            const data = getFilteredData();
+            const t = translations.en;
+
+            list.innerHTML = '';
+            if (data.length === 0) {
+                list.innerHTML = `<li style="text-align:center; color:#999; padding:15px;">${t.noHistory}</li>`;
+                return;
+            }
+
+            data.forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'history-item';
+                
+                let actionButtons = '';
+                if (state.viewTab === 'active') {
+                    actionButtons = `
+                        <button class="btn btn-secondary btn-sm" onclick="editTransaction(${item.id})">${t.edit}</button>
+                        <button class="btn btn-danger btn-sm" onclick="softDeleteTransaction(${item.id})">${t.delete}</button>
+                    `;
+                } else {
+                    actionButtons = `
+                        <button class="btn btn-primary btn-sm" onclick="restoreTransaction(${item.id})">${t.restoreBtn}</button>
+                        <button class="btn btn-danger btn-sm" onclick="permanentDeleteTransaction(${item.id})">${t.permanentDelete}</button>
+                    `;
+                }
+
+                let wString = `${item.weightMnd || 0} Mnd | ${item.weightKg || 0} Kg`;
+
+                li.innerHTML = `
+                    <div class="h-header">
+                        <span class="h-name">${item.party}</span>
+                        <span class="h-amount">${formatMoney(item.total)}</span>
+                    </div>
+                    <div class="h-meta">
+                        <span>${formatDateDisplay(item.date)} • ${item.vehicle || '-'}</span>
+                        <span>${wString}</span>
+                    </div>
+                    <div class="h-actions">
+                        <button class="btn btn-outline btn-sm" onclick="printBill(${item.id})">${t.print}</button>
+                        ${actionButtons}
+                    </div>
+                `;
+                list.appendChild(li);
+            });
+        }
+
+        function saveLocalStorage() {
+            localStorage.setItem('billApp_Mobile_v3', JSON.stringify({
+                transactions: state.transactions,
+                trash: state.trash
+            }));
+        }
+
+        // --- Printing & Bill ID ---
+
+        function printBill(id) {
+            const t = state.transactions.find(x => x.id === id);
+            if(t) {
+                prepareInvoice(t);
+                setTimeout(() => {
+                    window.print();
+                }, 100);
+            }
+        }
+
+        function prepareInvoice(t) {
+            const lang = translations.en;
+            // Header
+            document.getElementById('inv-head').textContent = lang.invHead;
+            document.getElementById('out-date').textContent = formatDateDisplay(t.date);
+            
+            // Calculate Bill Number based on chronological order
+            const sorted = [...state.transactions].sort((a, b) => new Date(a.date) - new Date(b.date));
+            const index = sorted.findIndex(x => x.id === t.id);
+            document.getElementById('out-bill-no').textContent = lang.billNo + (index + 1).toString().padStart(3, '0');
+
+            // Party Details
+            document.getElementById('out-party').textContent = t.party;
+            document.getElementById('out-vehicle').textContent = "Vehicle No: " + (t.vehicle || '-');
+
+            // Weight Details
+            document.getElementById('out-mnd').textContent = t.weightMnd || 0;
+            document.getElementById('out-kg').textContent = t.weightKg || 0;
+            document.getElementById('out-total-weight').textContent = (t.totalMnds || 0).toFixed(3);
+
+            // Table Data
+            document.getElementById('table-rate').textContent = t.rate;
+            document.getElementById('table-base').textContent = formatMoney(t.base);
+            document.getElementById('table-comm').textContent = formatMoney(t.commission);
+
+            // Totals
+            document.getElementById('final-base').textContent = formatMoney(t.base);
+            document.getElementById('final-total').textContent = formatMoney(t.total);
+
+            // Thank You Message
+            document.getElementById('out-thank-you').textContent = lang.thankYou;
+        }
+
+        // --- Backup / Restore ---
+        function exportData() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(state));
+            const downloadAnchorNode = document.createElement('a');
+            downloadAnchorNode.setAttribute("href", dataStr);
+            downloadAnchorNode.setAttribute("download", "billing_backup_" + new Date().toISOString().slice(0,10) + ".json");
+            document.body.appendChild(downloadAnchorNode);
+            downloadAnchorNode.click();
+            downloadAnchorNode.remove();
+        }
+
+        function importData(input) {
+            const file = input.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const imported = JSON.parse(e.target.result);
+                    if (Array.isArray(imported.transactions)) {
+                        if(confirm("Replace existing data?")) {
+                            state.transactions = imported.transactions;
+                            state.trash = imported.trash || [];
+                            saveLocalStorage();
+                            renderHistory();
+                            applyLanguage();
+                            showToast("Restored Successfully!");
+                        }
+                    } else {
+                        alert("Invalid backup file.");
+                    }
+                } catch(err) {
+                    alert("Error reading file.");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+    </script>
+</body>
+</html></body></html>
